@@ -12,3 +12,15 @@ Type|Description
 1|Minor
 2|Patch
 rc3|Release
+4|Commits after release
+dirty|Whether binary is built with uncommitted code
+
+
+
+Continuous Integration
+======================
+The project is leveraging [Travis-CI](https://travis-ci.org/emccode/dvdcli) for testing each build as it is checked in and distribute artifacts to proper locations.  
+
+Artifacts
+=========
+Artifacts are available in two main locations and installed via numerous methods.  You can find them at the releases page at [Github](https://github.com/emccode/dvdcli/releases), in addition to [Bintray](https://bintray.com/emccode/dvdcli).
