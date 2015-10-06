@@ -5,7 +5,7 @@ Releases
 
 Milestone|Maintainer|Target Date|Goals
 ---------|-----------|-----|----
-[dvdcli-0.1.0](https://github.com/emccode/dvdcli/issues?q=milestone%3A0.1.0)|@clintonskitson|10/06/2015|[Release 0.1](https://github.com/emccode/dvdcli/wiki/Release-0.1)
+|@clintonskitson|10/06/2015|[Release 0.1](https://github.com/emccode/dvdcli/wiki/Release-0.1)
 
 Roadmap
 ========
